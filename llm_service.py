@@ -597,13 +597,18 @@ def generate_quiz(
         if chunk_result.aviso_contenido:
             warnings.append(chunk_result.aviso_contenido)
 
+        accepted_in_chunk = 0
         for pregunta in chunk_result.preguntas:
+            # El modelo puede devolver más preguntas de las solicitadas.
+            if accepted_in_chunk >= chunk_q_count:
+                break
             norm_prompt = _normalize_text(pregunta.pregunta)
             if norm_prompt in seen_prompts_norm:
                 continue
             seen_prompts_norm.add(norm_prompt)
             forbidden_prompts.append(pregunta.pregunta)
             all_questions.append(pregunta)
+            accepted_in_chunk += 1
 
             norm_topic = _normalize_text(pregunta.tema)
             if norm_topic not in seen_topics_norm:

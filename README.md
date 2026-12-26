@@ -43,6 +43,8 @@ estudio-local-ia/
 ├── database.py        # Capa SQLite: tablas sessions, attempts y questions_log
 ├── llm_service.py     # Cliente Ollama, chunking, extracción de contexto y reintentos
 ├── app.py             # Interfaz Streamlit con navegación controlada por st.session_state
+├── .streamlit/
+│   └── config.toml    # Desactiva las estadísticas de uso de Streamlit
 ├── .gitignore         # Excluye entornos virtuales, cachés y base de datos local
 └── README.md          # Documentación del proyecto
 ```
