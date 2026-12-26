@@ -63,8 +63,8 @@ estudio-local-ia/
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/TU_USUARIO/estudio-local-ia.git
-cd estudio-local-ia
+git clone https://github.com/AtlantiXpyce/GoogleAIAppDeployment.git
+cd GoogleAIAppDeployment
 ```
 
 ### 2. Crear y activar el entorno virtual
